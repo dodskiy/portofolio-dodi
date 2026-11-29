@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dodipratama Krois — Web &amp; Mobile Developer</title>
+    <meta name="description" content="Portofolio resmi Dodipratama Krois, mahasiswa Teknik Informatika Universitas Khairun yang berfokus pada pengembangan web Laravel dan aplikasi mobile Flutter.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dodipratama Krois — Web &amp; Mobile Developer">
+    <meta property="og:description" content="Portofolio resmi Dodipratama Krois, mahasiswa Teknik Informatika Universitas Khairun yang berfokus pada pengembangan web Laravel dan aplikasi mobile Flutter.">
+    <meta property="og:url" content="http://localhost:8000">
+    <meta name="theme-color" content="#0C0B0A">
+    <link rel="canonical" href="http://localhost:8000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="http://localhost:8000/build/assets/app-D1em1n_c.css" /><link rel="modulepreload" as="script" href="http://localhost:8000/build/assets/app-5ItJS0iG.js" /><link rel="stylesheet" href="http://localhost:8000/build/assets/app-D1em1n_c.css" /><script type="module" src="http://localhost:8000/build/assets/app-5ItJS0iG.js"></script>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dodipratama Krois","jobTitle":"Web & Mobile Developer","url":"http://localhost:8000","email":"mailto:dodskiypratama@gmail.com","sameAs":["https://github.com/dodskiy"],"address":{"@type":"PostalAddress","addressLocality":"Ternate","addressRegion":"Maluku Utara","addressCountry":"ID"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Khairun"}}</script>
+</head>
+<body class="bg-[#0C0B0A] text-[#F5F2EB] font-sans antialiased selection:bg-[#B91C1C] selection:text-[#F5F2EB]">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-[#B91C1C] focus:text-[#F5F2EB] focus:px-4 focus:py-2 focus:rounded focus:text-sm focus:font-semibold">
+        Skip to content
+    </a>
+
+    <header x-data="{ open: false }" class="sticky top-0 z-40 bg-[#0C0B0A]/85 backdrop-blur-md border-b border-[#D4AF37]/15">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-18 flex items-center justify-between gap-4">
+            <a href="http://localhost:8000" class="inline-flex items-center gap-3 text-[#F5F2EB] min-h-[44px] group">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-[#D4AF37]/70 bg-[#141210] text-xs font-display font-bold text-[#D4AF37] shadow-[0_0_12px_rgba(212,175,55,0.2)] group-hover:border-[#E5C158] transition-colors">
+                    DK
+                </span>
+                <span class="flex flex-col leading-tight">
+                    <span class="font-display text-sm font-bold tracking-[0.12em] uppercase text-[#F5F2EB]">
+                        Dodipratama Krois
+                    </span>
+                    <span class="text-[10px] font-mono tracking-[0.18em] uppercase text-[#D4AF37]/85">
+                        Web &amp; Game UI Architect
+                    </span>
+                </span>
+            </a>
+
+            <nav aria-label="Main Navigation" class="hidden lg:flex items-center gap-7 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E]">
+                <a href="http://localhost:8000" class="hover:text-[#F5F2EB] transition-colors py-2 text-[#F5F2EB] border-b border-[#D4AF37]">
+                    Beranda
+                </a>
+                <a href="http://localhost:8000#tentang" class="hover:text-[#F5F2EB] transition-colors py-2">Tentang</a>
+                <a href="http://localhost:8000#keahlian" class="hover:text-[#F5F2EB] transition-colors py-2">Keahlian</a>
+                <a href="http://localhost:8000/proyek" class="hover:text-[#F5F2EB] transition-colors py-2 ">
+                    Proyek
+                </a>
+                <a href="http://localhost:8000#prestasi" class="hover:text-[#F5F2EB] transition-colors py-2">Prestasi</a>
+                <a href="http://localhost:8000#kontak" class="hover:text-[#F5F2EB] transition-colors py-2">Kontak</a>
+            </nav>
+
+            <div class="flex items-center gap-2.5">
+                <div class="inline-flex items-center border border-[#D4AF37]/30 rounded p-0.5 bg-[#141210]" role="group" aria-label="Language Switcher">
+                    <a href="http://localhost:8000/bahasa/id"
+                       class="px-2.5 py-1 text-[11px] font-mono font-semibold rounded transition-colors min-h-[32px] inline-flex items-center bg-[#B91C1C] text-[#F5F2EB]">
+                        ID
+                    </a>
+                    <a href="http://localhost:8000/bahasa/en"
+                       class="px-2.5 py-1 text-[11px] font-mono font-semibold rounded transition-colors min-h-[32px] inline-flex items-center text-[#A8A29E] hover:text-[#F5F2EB]">
+                        EN
+                    </a>
+                </div>
+
+                <button
+                    type="button"
+                    @click="open = !open"
+                    :aria-expanded="open.toString()"
+                    aria-label="Menu"
+                    class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-[#D4AF37]/30 bg-[#141210] text-[#F5F2EB] hover:border-[#D4AF37]"
+                >
+                    <svg x-show="!open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg x-show="open" x-cloak class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div x-show="open" x-cloak class="lg:hidden border-t border-[#D4AF37]/15 bg-[#141210] px-5 py-4 space-y-1">
+            <a @click="open = false" href="http://localhost:8000" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#F5F2EB]">Beranda</a>
+            <a @click="open = false" href="http://localhost:8000#tentang" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Tentang</a>
+            <a @click="open = false" href="http://localhost:8000#keahlian" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Keahlian</a>
+            <a @click="open = false" href="http://localhost:8000/proyek" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Proyek</a>
+            <a @click="open = false" href="http://localhost:8000#prestasi" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Prestasi</a>
+            <a @click="open = false" href="http://localhost:8000#kontak" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Kontak</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+            
+    <section id="hero-section" class="relative min-h-[calc(100vh-4.5rem)] flex flex-col justify-between overflow-hidden border-b border-[#D4AF37]/20 bg-[#0C0B0A]">
+        
+        <div
+            id="hero-bg-layer"
+            class="absolute inset-0 bg-cover bg-center bg-no-repeat scale-[1.06] will-change-transform"
+            style="background-image: url('http://localhost:8000/images/hero-rpg-diorama.jpg');"
+            aria-hidden="true"
+        ></div>
+
+        
+        <div class="hero-vignette absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+
+        
+        <canvas id="hero-embers" class="absolute inset-0 w-full h-full pointer-events-none z-10" aria-hidden="true"></canvas>
+
+        
+        <div class="relative z-20 max-w-7xl w-full mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-12 flex-1 flex items-center">
+            <div class="max-w-2xl space-y-6">
+                                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-[#D4AF37]/35 bg-[#141210]/80 backdrop-blur-sm text-xs font-mono tracking-wide text-[#E5C158]">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D4AF37] opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-[#D4AF37]"></span>
+                        </span>
+                        <span>Terbuka untuk magang &amp; proyek IT</span>
+                    </div>
+                
+                <div class="space-y-3">
+                    <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">
+                        Ternate, Maluku Utara &middot; Web, 3D &amp; Game UI
+                    </p>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-[#F5F2EB] leading-[1.08] tracking-tight drop-shadow-[0_4px_24px_rgba(0,0,0,0.85)]">
+                        Dodipratama Krois:<br>
+                        <span class="text-[#F5F2EB]/95">
+                            merangkai kode &amp; dunia visual
+                        </span>
+                    </h1>
+                </div>
+
+                <p class="text-base sm:text-lg text-[#F5F2EB]/80 leading-relaxed max-w-xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]">
+                    Mahasiswa Teknik Informatika Universitas Khairun yang membangun aplikasi web Laravel dan aplikasi mobile Flutter untuk instansi dan masyarakat.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                    <a href="#proyek" class="btn-primary">
+                        <span>Lihat Proyek</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                    <a href="http://localhost:8000/cv/unduh" class="btn-secondary">
+                        Unduh CV
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="relative z-20 max-w-7xl w-full mx-auto px-5 sm:px-8 pb-8 sm:pb-10">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 border-t border-white/15 pt-6">
+                                    <div class="space-y-1">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-[#F5F2EB] tracking-tight">
+                            5+
+                        </p>
+                        <p class="text-xs text-[#A8A29E] leading-snug">
+                            Proyek Nyata Instansi &amp; Kampus
+                        </p>
+                    </div>
+                                    <div class="space-y-1">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-[#F5F2EB] tracking-tight">
+                            2022
+                        </p>
+                        <p class="text-xs text-[#A8A29E] leading-snug">
+                            Teknik Informatika, Unkhair
+                        </p>
+                    </div>
+                                    <div class="space-y-1">
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-[#F5F2EB] tracking-tight">
+                            Juara 1 &amp; 2
+                        </p>
+                        <p class="text-xs text-[#A8A29E] leading-snug">
+                            Kompetisi Networking Daerah
+                        </p>
+                    </div>
+                                <div class="space-y-1">
+                    <p class="font-serif text-2xl sm:text-3xl font-bold text-[#D4AF37] tracking-tight">
+                        Web &amp; 3D
+                    </p>
+                    <p class="text-xs text-[#A8A29E] leading-snug">
+                        Laravel, Flutter &amp; Eksplorasi Game UI
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="tentang" class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 grid md:grid-cols-12 gap-8 items-start">
+            <div class="md:col-span-4 space-y-2">
+                <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Profil</p>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Tentang Saya</h2>
+            </div>
+            <div class="md:col-span-8 space-y-6">
+                <p class="text-base sm:text-lg text-[#F5F2EB]/85 leading-relaxed">
+                    Saya mahasiswa Teknik Informatika di Universitas Khairun (Ternate, Maluku Utara) yang berfokus pada pengembangan aplikasi web dan mobile. Berpengalaman membangun sistem absensi digital untuk KPU Kota Ternate dan Kelurahan Goto (Kota Tidore Kepulauan), serta aktif memimpin proyek aplikasi mobile kampus menggunakan PHP, Laravel, Flutter, dan Git.
+                </p>
+                <div class="grid sm:grid-cols-3 gap-4">
+                    <div class="card-surface rounded-lg p-4">
+                        <p class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37]">Lokasi</p>
+                        <p class="text-sm font-semibold text-[#F5F2EB] mt-1">Ternate, Maluku Utara</p>
+                    </div>
+                    <div class="card-surface rounded-lg p-4">
+                        <p class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37]">Email</p>
+                        <a href="mailto:dodskiypratama@gmail.com" class="text-sm font-semibold text-[#F5F2EB] mt-1 block truncate hover:text-[#E5C158] transition-colors">dodskiypratama@gmail.com</a>
+                    </div>
+                    <div class="card-surface rounded-lg p-4">
+                        <p class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37]">GitHub</p>
+                        <a href="https://github.com/dodskiy" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-[#F5F2EB] mt-1 block hover:text-[#E5C158] transition-colors">github.com/dodskiy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="keahlian" class="border-b border-[#D4AF37]/15 bg-[#110F0D]">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-10">
+            <div class="space-y-2">
+                <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Kompetensi</p>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Keahlian Teknis &amp; Soft Skill</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="card-surface rounded-lg p-6 space-y-5">
+                        <h3 class="font-display text-sm uppercase tracking-[0.14em] font-bold text-[#E5C158] border-b border-[#D4AF37]/15 pb-3">
+                            Pemrograman &amp; Pengembangan
+                        </h3>
+                        <div class="space-y-4">
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">HTML &amp; CSS</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 90</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 90%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Layout responsif &amp; semantik</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">PHP</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 85</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 85%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Backend web &amp; logika aplikasi</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Laravel</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 80</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 80%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">MVC, Blade, routing &amp; validasi</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Flutter / Dart</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 82</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 82%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Aplikasi mobile Android lintas platform</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">JavaScript</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 75</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 75%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Interaktivitas UI &amp; DOM</p>
+                                </div>
+                                                    </div>
+                    </div>
+                                    <div class="card-surface rounded-lg p-6 space-y-5">
+                        <h3 class="font-display text-sm uppercase tracking-[0.14em] font-bold text-[#E5C158] border-b border-[#D4AF37]/15 pb-3">
+                            Jaringan &amp; Dukungan IT
+                        </h3>
+                        <div class="space-y-4">
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Jaringan Komputer &amp; LAN</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 85</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 85%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Kabel LAN, topologi &amp; konfigurasi dasar</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">IT Support &amp; Troubleshooting</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 85</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 85%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Pemeliharaan perangkat &amp; jaringan instansi</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Ethical Hacking &amp; Cyber Security Dasar</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 78</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 78%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Simulasi keamanan jaringan, analisis kerentanan &amp; edukasi siber</p>
+                                </div>
+                                                    </div>
+                    </div>
+                                    <div class="card-surface rounded-lg p-6 space-y-5">
+                        <h3 class="font-display text-sm uppercase tracking-[0.14em] font-bold text-[#E5C158] border-b border-[#D4AF37]/15 pb-3">
+                            Alat &amp; Produktivitas
+                        </h3>
+                        <div class="space-y-4">
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Git &amp; GitHub</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 85</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 85%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Kontrol versi &amp; kolaborasi kode</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Microsoft Office (Word &amp; Excel)</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 88</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 88%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Dokumentasi &amp; pengolahan data</p>
+                                </div>
+                                                    </div>
+                    </div>
+                                    <div class="card-surface rounded-lg p-6 space-y-5">
+                        <h3 class="font-display text-sm uppercase tracking-[0.14em] font-bold text-[#E5C158] border-b border-[#D4AF37]/15 pb-3">
+                            Komunikasi &amp; Kolaborasi
+                        </h3>
+                        <div class="space-y-4">
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Teamwork</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 90</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 90%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Kolaborasi tim lomba &amp; organisasi</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Communication &amp; Public Speaking</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 85</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 85%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Presentasi proyek &amp; koordinasi</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Analytical Skills</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 85</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 85%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Pemecahan masalah teknis</p>
+                                </div>
+                                                            <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between text-sm">
+                                        <span class="font-semibold text-[#F5F2EB]">Customer Service &amp; Presentation</span>
+                                        <span class="font-mono text-xs text-[#D4AF37]">LVL 82</span>
+                                    </div>
+                                    <div class="w-full h-1.5 bg-[#0C0B0A] border border-white/10 rounded-full overflow-hidden">
+                                        <div class="h-full rounded-full bg-gradient-to-r from-[#B91C1C] to-[#D4AF37]" style="width: 82%"></div>
+                                    </div>
+                                    <p class="text-xs text-[#A8A29E]">Pelayanan pengguna &amp; demo produk</p>
+                                </div>
+                                                    </div>
+                    </div>
+                            </div>
+        </div>
+    </section>
+
+    
+    <section id="pengalaman" class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 grid lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="space-y-2">
+                    <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Rekam Jejak</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Pengalaman Kerja &amp; Proyek</h2>
+                </div>
+
+                <div class="space-y-4">
+                                            <article class="card-surface rounded-lg p-6 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-[11px] font-mono uppercase tracking-wider px-2.5 py-1 border border-[#D4AF37]/30 rounded bg-[#0C0B0A] text-[#E5C158]">
+                                    Magang
+                                </span>
+                                <span class="text-xs font-mono text-[#A8A29E]">Jul 2025 – Agu 2025</span>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-[#F5F2EB]">Developer Frontend (Kerja Praktik)</h3>
+                                <p class="text-sm font-medium text-[#D4AF37]/90">KPU Kota Ternate</p>
+                            </div>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Melaksanakan kerja praktik selama 2 bulan dan merancang serta membangun website absensi mahasiswa magang untuk digunakan secara langsung oleh instansi KPU Kota Ternate.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-6 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-[11px] font-mono uppercase tracking-wider px-2.5 py-1 border border-[#D4AF37]/30 rounded bg-[#0C0B0A] text-[#E5C158]">
+                                    Proyek Kampus
+                                </span>
+                                <span class="text-xs font-mono text-[#A8A29E]">Mei 2022 – Jul 2025</span>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-[#F5F2EB]">Developer Mobile</h3>
+                                <p class="text-sm font-medium text-[#D4AF37]/90">Universitas Khairun (Event &amp; Panitia Kampus)</p>
+                            </div>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Mengembangkan proyek aplikasi mobile Android menggunakan Flutter untuk berbagai event kampus serta dipercaya sebagai Penanggung Jawab (PJ) stand mobile pada pameran teknologi kampus periode 2023–2025.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-6 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-[11px] font-mono uppercase tracking-wider px-2.5 py-1 border border-[#D4AF37]/30 rounded bg-[#0C0B0A] text-[#E5C158]">
+                                    Magang
+                                </span>
+                                <span class="text-xs font-mono text-[#A8A29E]">Jul 2024 – Agu 2024</span>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-[#F5F2EB]">IT Support</h3>
+                                <p class="text-sm font-medium text-[#D4AF37]/90">KPU Kota Ternate</p>
+                            </div>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Mendukung operasional perangkat keras, jaringan lokal (LAN), serta pemecahan masalah teknis harian staf di lingkungan KPU Kota Ternate.</p>
+                        </article>
+                                    </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-6">
+                <div class="space-y-2">
+                    <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Akademik</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Pendidikan</h2>
+                </div>
+
+                                    <article class="card-surface rounded-lg p-6 space-y-4">
+                        <div class="space-y-1">
+                            <span class="text-xs font-mono text-[#D4AF37]">2022 – Sekarang (Mahasiswa Aktif)</span>
+                            <h3 class="text-lg font-bold text-[#F5F2EB]">Universitas Khairun</h3>
+                            <p class="text-sm font-semibold text-[#F5F2EB]/90">S1 Teknik Informatika</p>
+                            <p class="text-xs text-[#A8A29E]">Ternate, Maluku Utara</p>
+                        </div>
+                        <ul class="space-y-2 border-t border-[#D4AF37]/15 pt-4 text-sm text-[#A8A29E]">
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                    <span>Fokus belajar pengembangan web (HTML, CSS, PHP, Laravel) dan pengembangan mobile (Flutter).</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                    <span>Aktif dalam kepengurusan kampus dan divisi minat &amp; bakat (Mobile App dan Ethical Hacking).</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                    <span>Penanggung Jawab (PJ) stand Mobile App selama Expo periode 2023–2025.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                    <span>Membangun sistem absensi magang untuk KPU Kota Ternate dan Kelurahan Goto, Kota Tidore Kepulauan.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                    <span>Aktif mempublikasikan proyek di GitHub (github.com/dodskiy).</span>
+                                </li>
+                                                    </ul>
+                    </article>
+                            </div>
+        </div>
+    </section>
+
+    
+    <section id="proyek" x-data="{ filter: 'all' }" class="border-b border-[#D4AF37]/15 bg-[#110F0D]">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div class="space-y-2">
+                    <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Karya Pilihan</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Proyek Unggulan</h2>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" @click="filter = 'all'"
+                        :class="filter === 'all' ? 'bg-[#B91C1C] text-[#F5F2EB] border-[#DC2626]' : 'bg-[#141210] text-[#A8A29E] border-[#D4AF37]/25 hover:border-[#D4AF37] hover:text-[#F5F2EB]'"
+                        class="px-4 py-2 text-xs font-mono uppercase tracking-wider font-semibold border rounded transition-colors min-h-[40px]">
+                        Semua
+                    </button>
+                    <button type="button" @click="filter = 'web'"
+                        :class="filter === 'web' ? 'bg-[#B91C1C] text-[#F5F2EB] border-[#DC2626]' : 'bg-[#141210] text-[#A8A29E] border-[#D4AF37]/25 hover:border-[#D4AF37] hover:text-[#F5F2EB]'"
+                        class="px-4 py-2 text-xs font-mono uppercase tracking-wider font-semibold border rounded transition-colors min-h-[40px]">
+                        Web
+                    </button>
+                    <button type="button" @click="filter = 'mobile'"
+                        :class="filter === 'mobile' ? 'bg-[#B91C1C] text-[#F5F2EB] border-[#DC2626]' : 'bg-[#141210] text-[#A8A29E] border-[#D4AF37]/25 hover:border-[#D4AF37] hover:text-[#F5F2EB]'"
+                        class="px-4 py-2 text-xs font-mono uppercase tracking-wider font-semibold border rounded transition-colors min-h-[40px]">
+                        Mobile
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                                    <article
+                        x-show="filter === 'all' || filter === 'web'"
+                        class="card-surface rounded-lg overflow-hidden flex flex-col justify-between"
+                    >
+                        <div>
+                            <div class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]/90 p-5">
+    <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#B91C1C]"></span>
+            <span class="w-2 h-2 rounded-full bg-[#D4AF37]/70"></span>
+            <span class="w-2 h-2 rounded-full bg-[#A8A29E]/40"></span>
+        </div>
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37] border border-[#D4AF37]/30 px-2 py-0.5 rounded bg-[#141210]">
+            Web &middot; 2025
+        </span>
+    </div>
+
+            <div class="border border-[#D4AF37]/20 rounded-md p-3 bg-[#141210] space-y-2 text-xs">
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+                <span class="font-semibold text-[#F5F2EB]">Absensi Magang &mdash; KPU</span>
+                <span class="font-mono text-[11px] px-1.5 py-0.5 border border-emerald-500/40 rounded text-emerald-400 bg-emerald-500/10">Hadir</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-[11px] text-[#A8A29E] pt-1">
+                <div class="border border-white/10 rounded p-1.5 bg-[#0C0B0A]/60">
+                    <span class="block text-[#A8A29E]/80">Masuk</span>
+                    <span class="font-mono font-semibold text-[#F5F2EB]">08:00</span>
+                </div>
+                <div class="border border-white/10 rounded p-1.5 bg-[#0C0B0A]/60">
+                    <span class="block text-[#A8A29E]/80">Pulang</span>
+                    <span class="font-mono font-semibold text-[#F5F2EB]">16:30</span>
+                </div>
+                <div class="border border-white/10 rounded p-1.5 bg-[#0C0B0A]/60">
+                    <span class="block text-[#A8A29E]/80">Rekap</span>
+                    <span class="font-mono font-semibold text-[#D4AF37]">100%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+                            <div class="p-6 space-y-3">
+                                <p class="text-xs font-mono text-[#D4AF37]">KPU Kota Ternate</p>
+                                <h3 class="text-lg font-bold text-[#F5F2EB] leading-snug">
+                                    Website Absensi Magang KPU Kota Ternate
+                                </h3>
+                                <p class="text-sm text-[#A8A29E] leading-relaxed">
+                                    Sistem absensi berbasis web yang dirancang saat kerja praktik untuk mendata kehadiran mahasiswa magang di KPU Kota Ternate secara digital dan terstruktur.
+                                </p>
+                                <div class="flex flex-wrap gap-1.5 pt-1">
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            HTML
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            CSS
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            PHP
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Laravel
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            JavaScript
+                                        </span>
+                                                                    </div>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+                            <a href="http://localhost:8000/proyek/sistem-absensi-kpu-kota-ternate" class="btn-primary w-full text-center">
+                                Detail Proyek
+                            </a>
+                        </div>
+                    </article>
+                                    <article
+                        x-show="filter === 'all' || filter === 'mobile'"
+                        class="card-surface rounded-lg overflow-hidden flex flex-col justify-between"
+                    >
+                        <div>
+                            <div class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]/90 p-5">
+    <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#B91C1C]"></span>
+            <span class="w-2 h-2 rounded-full bg-[#D4AF37]/70"></span>
+            <span class="w-2 h-2 rounded-full bg-[#A8A29E]/40"></span>
+        </div>
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37] border border-[#D4AF37]/30 px-2 py-0.5 rounded bg-[#141210]">
+            Mobile &middot; 2026
+        </span>
+    </div>
+
+            <div class="border border-[#D4AF37]/20 rounded-md p-3 bg-[#141210] flex items-center justify-between gap-3 text-xs">
+            <div class="space-y-1">
+                <span class="font-semibold text-[#F5F2EB] block">Kelurahan Goto Mobile</span>
+                <span class="text-[11px] text-[#A8A29E] block">Magang Berdampak &middot; Tidore</span>
+            </div>
+            <div class="border border-[#D4AF37]/60 bg-[#B91C1C]/20 rounded px-2.5 py-1.5 font-mono text-[11px] font-semibold text-[#E5C158]">
+                Check-In
+            </div>
+        </div>
+    </div>
+                            <div class="p-6 space-y-3">
+                                <p class="text-xs font-mono text-[#D4AF37]">Kelurahan Goto, Kota Tidore Kepulauan</p>
+                                <h3 class="text-lg font-bold text-[#F5F2EB] leading-snug">
+                                    Aplikasi Absensi Magang Berdampak — Kelurahan Goto
+                                </h3>
+                                <p class="text-sm text-[#A8A29E] leading-relaxed">
+                                    Aplikasi absensi mahasiswa peserta program Magang Berdampak yang dikembangkan untuk mendukung tertib administrasi kehadiran di Kelurahan Goto, Kota Tidore Kepulauan.
+                                </p>
+                                <div class="flex flex-wrap gap-1.5 pt-1">
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Flutter
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Dart
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            PHP
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            REST API
+                                        </span>
+                                                                    </div>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+                            <a href="http://localhost:8000/proyek/aplikasi-absensi-magang-berdampak-goto" class="btn-primary w-full text-center">
+                                Detail Proyek
+                            </a>
+                        </div>
+                    </article>
+                                    <article
+                        x-show="filter === 'all' || filter === 'mobile'"
+                        class="card-surface rounded-lg overflow-hidden flex flex-col justify-between"
+                    >
+                        <div>
+                            <div class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]/90 p-5">
+    <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#B91C1C]"></span>
+            <span class="w-2 h-2 rounded-full bg-[#D4AF37]/70"></span>
+            <span class="w-2 h-2 rounded-full bg-[#A8A29E]/40"></span>
+        </div>
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37] border border-[#D4AF37]/30 px-2 py-0.5 rounded bg-[#141210]">
+            Mobile &middot; 2024
+        </span>
+    </div>
+
+            <div class="border border-[#D4AF37]/20 rounded-md p-3 bg-[#141210] space-y-2 text-xs">
+            <div class="flex items-center justify-between">
+                <span class="font-semibold text-[#F5F2EB]">Flutter Android Showcase</span>
+                <span class="font-mono text-[11px] text-[#D4AF37]">Expo 2023&ndash;2025</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">UI Screen</span>
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">Navigation</span>
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">GitHub</span>
+            </div>
+        </div>
+    </div>
+                            <div class="p-6 space-y-3">
+                                <p class="text-xs font-mono text-[#D4AF37]">HMTI &amp; Universitas Khairun</p>
+                                <h3 class="text-lg font-bold text-[#F5F2EB] leading-snug">
+                                    Aplikasi Mobile Android — Expo Teknik Informatika
+                                </h3>
+                                <p class="text-sm text-[#A8A29E] leading-relaxed">
+                                    Rangkaian proyek aplikasi mobile Android berbasis Flutter yang dikembangkan dan dipamerkan pada kegiatan Expo serta pameran teknologi kampus periode 2023–2025.
+                                </p>
+                                <div class="flex flex-wrap gap-1.5 pt-1">
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Flutter
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Dart
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Git
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            GitHub
+                                        </span>
+                                                                    </div>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+                            <a href="http://localhost:8000/proyek/proyek-aplikasi-mobile-expo-kampus" class="btn-primary w-full text-center">
+                                Detail Proyek
+                            </a>
+                        </div>
+                    </article>
+                                    <article
+                        x-show="filter === 'all' || filter === 'mobile'"
+                        class="card-surface rounded-lg overflow-hidden flex flex-col justify-between"
+                    >
+                        <div>
+                            <div class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]/90 p-5">
+    <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#B91C1C]"></span>
+            <span class="w-2 h-2 rounded-full bg-[#D4AF37]/70"></span>
+            <span class="w-2 h-2 rounded-full bg-[#A8A29E]/40"></span>
+        </div>
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37] border border-[#D4AF37]/30 px-2 py-0.5 rounded bg-[#141210]">
+            Mobile &middot; 2025
+        </span>
+    </div>
+
+            <div class="border border-[#D4AF37]/20 rounded-md p-3 bg-[#141210] space-y-2 text-xs">
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+                <span class="font-semibold text-[#F5F2EB]">Bank Sampah &mdash; Expo 8.0</span>
+                <span class="font-mono text-[11px] px-1.5 py-0.5 border border-emerald-500/40 rounded text-emerald-400 bg-emerald-500/10">Eco App</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-[11px] text-[#A8A29E] pt-1">
+                <div class="border border-white/10 rounded p-1.5 bg-[#0C0B0A]/60">
+                    <span class="block text-[#A8A29E]/80">Setor</span>
+                    <span class="font-mono font-semibold text-[#F5F2EB]">4.2 kg</span>
+                </div>
+                <div class="border border-white/10 rounded p-1.5 bg-[#0C0B0A]/60">
+                    <span class="block text-[#A8A29E]/80">Poin</span>
+                    <span class="font-mono font-semibold text-[#D4AF37]">1.250</span>
+                </div>
+                <div class="border border-white/10 rounded p-1.5 bg-[#0C0B0A]/60">
+                    <span class="block text-[#A8A29E]/80">Stand</span>
+                    <span class="font-mono font-semibold text-[#F5F2EB]">Mobile</span>
+                </div>
+            </div>
+        </div>
+    </div>
+                            <div class="p-6 space-y-3">
+                                <p class="text-xs font-mono text-[#D4AF37]">Expo Informatika 8.0 — Stand Mobile HMTI</p>
+                                <h3 class="text-lg font-bold text-[#F5F2EB] leading-snug">
+                                    Aplikasi Bank Sampah — Stand Mobile Expo Informatika 8.0
+                                </h3>
+                                <p class="text-sm text-[#A8A29E] leading-relaxed">
+                                    Aplikasi mobile Bank Sampah yang dipamerkan pada Stand Mobile Expo Informatika 8.0 untuk memudahkan pencatatan setoran sampah terpilah, poin nasabah, dan edukasi daur ulang.
+                                </p>
+                                <div class="flex flex-wrap gap-1.5 pt-1">
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Flutter
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Dart
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            REST API
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            GitHub
+                                        </span>
+                                                                    </div>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+                            <a href="http://localhost:8000/proyek/aplikasi-bank-sampah-expo-informatika-8" class="btn-primary w-full text-center">
+                                Detail Proyek
+                            </a>
+                        </div>
+                    </article>
+                                    <article
+                        x-show="filter === 'all' || filter === 'mobile'"
+                        class="card-surface rounded-lg overflow-hidden flex flex-col justify-between"
+                    >
+                        <div>
+                            <div class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]/90 p-5">
+    <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#B91C1C]"></span>
+            <span class="w-2 h-2 rounded-full bg-[#D4AF37]/70"></span>
+            <span class="w-2 h-2 rounded-full bg-[#A8A29E]/40"></span>
+        </div>
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37] border border-[#D4AF37]/30 px-2 py-0.5 rounded bg-[#141210]">
+            Mobile &middot; 2025
+        </span>
+    </div>
+
+            <div class="border border-[#D4AF37]/20 rounded-md p-3 bg-[#141210] space-y-2 text-xs">
+            <div class="flex items-center justify-between border-b border-white/10 pb-2">
+                <span class="font-semibold text-[#F5F2EB]">Laju-App &mdash; On-Demand</span>
+                <span class="font-mono text-[11px] px-1.5 py-0.5 border border-[#D4AF37]/40 rounded text-[#E5C158] bg-[#B91C1C]/20">Active</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#E5C158] bg-[#0C0B0A]/60">LajuRide</span>
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">LajuCar</span>
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">LajuSend</span>
+            </div>
+        </div>
+    </div>
+                            <div class="p-6 space-y-3">
+                                <p class="text-xs font-mono text-[#D4AF37]">Proyek Mandiri &amp; Eksplorasi Produk</p>
+                                <h3 class="text-lg font-bold text-[#F5F2EB] leading-snug">
+                                    Laju-App — Aplikasi Transportasi &amp; Layanan On-Demand
+                                </h3>
+                                <p class="text-sm text-[#A8A29E] leading-relaxed">
+                                    Aplikasi mobile layanan transportasi dan pengantaran on-demand (serupa Grab) dengan alur pemesanan ojek, kurir lokal, estimasi tarif, dan pelacakan rute.
+                                </p>
+                                <div class="flex flex-wrap gap-1.5 pt-1">
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Flutter
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Dart
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            Maps UI
+                                        </span>
+                                                                            <span class="px-2 py-0.5 text-[11px] font-mono border border-white/10 rounded bg-[#0C0B0A] text-[#F5F2EB]/85">
+                                            REST API
+                                        </span>
+                                                                    </div>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+                            <a href="http://localhost:8000/proyek/laju-app-transportasi-on-demand" class="btn-primary w-full text-center">
+                                Detail Proyek
+                            </a>
+                        </div>
+                    </article>
+                            </div>
+
+            <div class="pt-2">
+                <a href="http://localhost:8000/proyek" class="btn-secondary">
+                    Lihat Semua Proyek
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="prestasi" class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-14">
+            <div class="space-y-6">
+                <div class="space-y-2">
+                    <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Penghargaan</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Prestasi &amp; Pengakuan</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                                            <article class="card-surface rounded-lg p-5 space-y-2.5">
+                            <div class="flex items-center justify-between gap-2 text-xs font-mono text-[#A8A29E]">
+                                <span>Kelurahan Goto, Kota Tidore Kepulauan</span>
+                                <span class="px-2 py-0.5 border border-[#D4AF37]/30 rounded text-[#E5C158] bg-[#0C0B0A]">2026</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB] leading-snug">Pengembang Aplikasi Absensi Mahasiswa Magang Berdampak</h3>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Merancang dan mengimplementasikan aplikasi absensi mahasiswa untuk program Magang Berdampak di Kelurahan Goto.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-5 space-y-2.5">
+                            <div class="flex items-center justify-between gap-2 text-xs font-mono text-[#A8A29E]">
+                                <span>Expo UMMU Informatika</span>
+                                <span class="px-2 py-0.5 border border-[#D4AF37]/30 rounded text-[#E5C158] bg-[#0C0B0A]">2024</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB] leading-snug">Juara 1 Lomba Networking (Tim)</h3>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Meraih peringkat pertama dalam kompetisi perakitan kabel LAN dan konfigurasi jaringan komputer secara tim.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-5 space-y-2.5">
+                            <div class="flex items-center justify-between gap-2 text-xs font-mono text-[#A8A29E]">
+                                <span>Dies Natalis Teknik Informatika</span>
+                                <span class="px-2 py-0.5 border border-[#D4AF37]/30 rounded text-[#E5C158] bg-[#0C0B0A]">2024</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB] leading-snug">Juara 2 Lomba Networking (Tim)</h3>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Meraih peringkat kedua dalam kompetisi jaringan komputer dan instalasi kabel LAN pada perayaan Dies Natalis Teknik Informatika.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-5 space-y-2.5">
+                            <div class="flex items-center justify-between gap-2 text-xs font-mono text-[#A8A29E]">
+                                <span>HMTI Universitas Khairun</span>
+                                <span class="px-2 py-0.5 border border-[#D4AF37]/30 rounded text-[#E5C158] bg-[#0C0B0A]">2024</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB] leading-snug">Staff of the Month — Divisi Minat &amp; Bakat Mobile App</h3>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Penghargaan sebagai salah satu anggota paling aktif dan berdedikasi dalam pembelajaran serta pengembangan aplikasi mobile.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-5 space-y-2.5">
+                            <div class="flex items-center justify-between gap-2 text-xs font-mono text-[#A8A29E]">
+                                <span>KPU Kota Ternate</span>
+                                <span class="px-2 py-0.5 border border-[#D4AF37]/30 rounded text-[#E5C158] bg-[#0C0B0A]">2025</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB] leading-snug">Apresiasi Pembangunan Sistem Absensi Anak Magang (KP)</h3>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Membangun website sistem absensi mahasiswa magang yang digunakan untuk kebutuhan pencatatan kehadiran di KPU Kota Ternate.</p>
+                        </article>
+                                    </div>
+            </div>
+
+            <div class="space-y-6">
+                <div class="space-y-2">
+                    <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Kontribusi</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Organisasi &amp; Kepanitiaan</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-5">
+                                            <article class="card-surface rounded-lg p-6 space-y-2.5">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-xs font-mono text-[#D4AF37]">Mar 2024 – Feb 2026</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB]">Anggota Minat &amp; Bakat Bidang Mobile App</h3>
+                            <p class="text-sm font-medium text-[#F5F2EB]/85">Himpunan Mahasiswa Teknik Informatika (HMTI) — Universitas Khairun</p>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Berperan aktif sebagai anggota pengembang mobile, mengikuti pelatihan teknis, serta berkolaborasi dalam pembuatan proyek aplikasi kampus.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-6 space-y-2.5">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-xs font-mono text-[#D4AF37]">Mar 2024 – Feb 2026</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB]">Anggota Minat &amp; Bakat Bidang Ethical Hacking</h3>
+                            <p class="text-sm font-medium text-[#F5F2EB]/85">Himpunan Mahasiswa Teknik Informatika (HMTI) — Universitas Khairun</p>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Aktif mempelajari dan mempraktikkan dasar keamanan siber, analisis kerentanan jaringan/web, serta berkolaborasi dalam kegiatan edukasi keamanan digital di lingkungan HMTI.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-6 space-y-2.5">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-xs font-mono text-[#D4AF37]">2023 – 2025</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB]">Penanggung Jawab (PJ) Stand Mobile App</h3>
+                            <p class="text-sm font-medium text-[#F5F2EB]/85">Expo Teknik Informatika — Universitas Khairun</p>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Mengelola stand pameran aplikasi mobile dan mempresentasikan karya mahasiswa kepada pengunjung selama periode Expo 2023–2025.</p>
+                        </article>
+                                            <article class="card-surface rounded-lg p-6 space-y-2.5">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-xs font-mono text-[#D4AF37]">2023 – 2025</span>
+                            </div>
+                            <h3 class="text-base font-bold text-[#F5F2EB]">Penanggung Jawab (PJ) Stand Ethical Hacking</h3>
+                            <p class="text-sm font-medium text-[#F5F2EB]/85">Expo Teknik Informatika — Universitas Khairun</p>
+                            <p class="text-sm text-[#A8A29E] leading-relaxed">Bertanggung jawab mengelola stand pameran Ethical Hacking, mendemonstrasikan simulasi keamanan jaringan dan pengujian kerentanan dasar, serta mengedukasi pengunjung Expo.</p>
+                        </article>
+                                    </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="kontak" class="bg-[#110F0D]">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 grid lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 space-y-6">
+                <div class="space-y-2">
+                    <p class="text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37]">Mari Terhubung</p>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#F5F2EB]">Hubungi Saya</h2>
+                </div>
+                <p class="text-sm sm:text-base text-[#A8A29E] leading-relaxed">
+                    Tertarik berdiskusi tentang peluang magang, kerja penuh waktu, atau proyek pengembangan web &amp; mobile? Kirim pesan langsung melalui formulir di bawah ini atau lewat WhatsApp.
+                </p>
+
+                <div class="space-y-3 pt-2">
+                    <a href="https://wa.me/6285754530946" target="_blank" rel="noopener noreferrer" class="btn-primary w-full">
+                        Hubungi via WhatsApp
+                    </a>
+                    <a href="mailto:dodskiypratama@gmail.com" class="btn-secondary w-full">
+                        Kirim Email Langsung (dodskiypratama@gmail.com)
+                    </a>
+                    <a href="https://github.com/dodskiy" target="_blank" rel="noopener noreferrer" class="btn-secondary w-full">
+                        Profil GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7">
+                <div class="card-surface rounded-lg p-6 sm:p-8">
+                    
+                    
+                    <form action="http://localhost:8000/kontak" method="POST" class="space-y-4">
+                        <input type="hidden" name="_token" value="sxQ3X3WuFp34TY00uioTPGJ0hkjAZHBYomgD1mBK" autocomplete="off">
+                        
+                        <div class="hidden" aria-hidden="true">
+                            <label for="website">Website</label>
+                            <input type="text" name="website" id="website" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="name" class="block text-xs font-mono uppercase tracking-wider text-[#D4AF37] mb-1.5">Nama Lengkap</label>
+                                <input type="text" id="name" name="name" value="" required
+                                    placeholder="Nama Anda"
+                                    class="w-full min-h-[44px] px-3.5 py-2.5 text-sm bg-[#0C0B0A] text-[#F5F2EB] placeholder:text-[#A8A29E]/50 border border-[#D4AF37]/25 rounded focus:border-[#D4AF37] focus:outline-none">
+                                                            </div>
+
+                            <div>
+                                <label for="email" class="block text-xs font-mono uppercase tracking-wider text-[#D4AF37] mb-1.5">Alamat Email</label>
+                                <input type="email" id="email" name="email" value="" required
+                                    placeholder="nama@email.com"
+                                    class="w-full min-h-[44px] px-3.5 py-2.5 text-sm bg-[#0C0B0A] text-[#F5F2EB] placeholder:text-[#A8A29E]/50 border border-[#D4AF37]/25 rounded focus:border-[#D4AF37] focus:outline-none">
+                                                            </div>
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-xs font-mono uppercase tracking-wider text-[#D4AF37] mb-1.5">Subjek</label>
+                            <input type="text" id="subject" name="subject" value="" required
+                                placeholder="Mis. Tawaran Magang / Proyek Website"
+                                class="w-full min-h-[44px] px-3.5 py-2.5 text-sm bg-[#0C0B0A] text-[#F5F2EB] placeholder:text-[#A8A29E]/50 border border-[#D4AF37]/25 rounded focus:border-[#D4AF37] focus:outline-none">
+                                                    </div>
+
+                        <div>
+                            <label for="message" class="block text-xs font-mono uppercase tracking-wider text-[#D4AF37] mb-1.5">Pesan</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Ceritakan kebutuhan atau pertanyaan Anda..."
+                                class="w-full px-3.5 py-2.5 text-sm bg-[#0C0B0A] text-[#F5F2EB] placeholder:text-[#A8A29E]/50 border border-[#D4AF37]/25 rounded focus:border-[#D4AF37] focus:outline-none"></textarea>
+                                                    </div>
+
+                        <button type="submit" class="btn-primary w-full sm:w-auto">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="border-t border-[#D4AF37]/15 bg-[#0C0B0A] mt-20">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-[#A8A29E]">
+            <div>
+                <p class="font-display font-semibold tracking-wider text-[#F5F2EB]">Dodipratama Krois</p>
+                <p class="mt-1 text-xs">&copy; 2026 Seluruh hak cipta dilindungi. Dibangun dengan Laravel &amp; Tailwind CSS.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-5 text-xs font-mono uppercase tracking-wider">
+                <a href="https://github.com/dodskiy" target="_blank" rel="noopener noreferrer" class="hover:text-[#D4AF37] transition-colors py-1">GitHub</a>
+                <a href="mailto:dodskiypratama@gmail.com" class="hover:text-[#D4AF37] transition-colors py-1">Email</a>
+                <a href="https://wa.me/6285754530946" target="_blank" rel="noopener noreferrer" class="hover:text-[#D4AF37] transition-colors py-1">WhatsApp</a>
+                <a href="http://localhost:8000/cv/unduh" class="text-[#D4AF37] hover:text-[#E5C158] transition-colors py-1">Unduh CV</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

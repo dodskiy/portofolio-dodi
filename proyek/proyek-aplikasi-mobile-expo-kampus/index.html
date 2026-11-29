@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Android Mobile App Showcase — Informatics Expo — Dodipratama Krois</title>
+    <meta name="description" content="A series of Flutter-based Android mobile applications built and showcased during campus technology Expos from 2023 to 2025.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Android Mobile App Showcase — Informatics Expo — Dodipratama Krois">
+    <meta property="og:description" content="A series of Flutter-based Android mobile applications built and showcased during campus technology Expos from 2023 to 2025.">
+    <meta property="og:url" content="http://localhost:8000/proyek/proyek-aplikasi-mobile-expo-kampus">
+    <meta name="theme-color" content="#0C0B0A">
+    <link rel="canonical" href="http://localhost:8000/proyek/proyek-aplikasi-mobile-expo-kampus">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="http://localhost:8000/build/assets/app-D1em1n_c.css" /><link rel="modulepreload" as="script" href="http://localhost:8000/build/assets/app-5ItJS0iG.js" /><link rel="stylesheet" href="http://localhost:8000/build/assets/app-D1em1n_c.css" /><script type="module" src="http://localhost:8000/build/assets/app-5ItJS0iG.js"></script>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dodipratama Krois","jobTitle":"Web & Mobile Developer","url":"http://localhost:8000","email":"mailto:dodskiypratama@gmail.com","sameAs":["https://github.com/dodskiy"],"address":{"@type":"PostalAddress","addressLocality":"Ternate","addressRegion":"Maluku Utara","addressCountry":"ID"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Khairun"}}</script>
+</head>
+<body class="bg-[#0C0B0A] text-[#F5F2EB] font-sans antialiased selection:bg-[#B91C1C] selection:text-[#F5F2EB]">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-[#B91C1C] focus:text-[#F5F2EB] focus:px-4 focus:py-2 focus:rounded focus:text-sm focus:font-semibold">
+        Skip to content
+    </a>
+
+    <header x-data="{ open: false }" class="sticky top-0 z-40 bg-[#0C0B0A]/85 backdrop-blur-md border-b border-[#D4AF37]/15">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-18 flex items-center justify-between gap-4">
+            <a href="http://localhost:8000" class="inline-flex items-center gap-3 text-[#F5F2EB] min-h-[44px] group">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-[#D4AF37]/70 bg-[#141210] text-xs font-display font-bold text-[#D4AF37] shadow-[0_0_12px_rgba(212,175,55,0.2)] group-hover:border-[#E5C158] transition-colors">
+                    DK
+                </span>
+                <span class="flex flex-col leading-tight">
+                    <span class="font-display text-sm font-bold tracking-[0.12em] uppercase text-[#F5F2EB]">
+                        Dodipratama Krois
+                    </span>
+                    <span class="text-[10px] font-mono tracking-[0.18em] uppercase text-[#D4AF37]/85">
+                        Web &amp; Game UI Architect
+                    </span>
+                </span>
+            </a>
+
+            <nav aria-label="Main Navigation" class="hidden lg:flex items-center gap-7 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E]">
+                <a href="http://localhost:8000" class="hover:text-[#F5F2EB] transition-colors py-2 ">
+                    Home
+                </a>
+                <a href="http://localhost:8000#tentang" class="hover:text-[#F5F2EB] transition-colors py-2">About</a>
+                <a href="http://localhost:8000#keahlian" class="hover:text-[#F5F2EB] transition-colors py-2">Skills</a>
+                <a href="http://localhost:8000/proyek" class="hover:text-[#F5F2EB] transition-colors py-2 text-[#F5F2EB] border-b border-[#D4AF37]">
+                    Projects
+                </a>
+                <a href="http://localhost:8000#prestasi" class="hover:text-[#F5F2EB] transition-colors py-2">Achievements</a>
+                <a href="http://localhost:8000#kontak" class="hover:text-[#F5F2EB] transition-colors py-2">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-2.5">
+                <div class="inline-flex items-center border border-[#D4AF37]/30 rounded p-0.5 bg-[#141210]" role="group" aria-label="Language Switcher">
+                    <a href="http://localhost:8000/bahasa/id"
+                       class="px-2.5 py-1 text-[11px] font-mono font-semibold rounded transition-colors min-h-[32px] inline-flex items-center text-[#A8A29E] hover:text-[#F5F2EB]">
+                        ID
+                    </a>
+                    <a href="http://localhost:8000/bahasa/en"
+                       class="px-2.5 py-1 text-[11px] font-mono font-semibold rounded transition-colors min-h-[32px] inline-flex items-center bg-[#B91C1C] text-[#F5F2EB]">
+                        EN
+                    </a>
+                </div>
+
+                <button
+                    type="button"
+                    @click="open = !open"
+                    :aria-expanded="open.toString()"
+                    aria-label="Menu"
+                    class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-[#D4AF37]/30 bg-[#141210] text-[#F5F2EB] hover:border-[#D4AF37]"
+                >
+                    <svg x-show="!open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg x-show="open" x-cloak class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div x-show="open" x-cloak class="lg:hidden border-t border-[#D4AF37]/15 bg-[#141210] px-5 py-4 space-y-1">
+            <a @click="open = false" href="http://localhost:8000" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#F5F2EB]">Home</a>
+            <a @click="open = false" href="http://localhost:8000#tentang" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">About</a>
+            <a @click="open = false" href="http://localhost:8000#keahlian" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Skills</a>
+            <a @click="open = false" href="http://localhost:8000/proyek" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Projects</a>
+            <a @click="open = false" href="http://localhost:8000#prestasi" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Achievements</a>
+            <a @click="open = false" href="http://localhost:8000#kontak" class="block py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#A8A29E] hover:text-[#F5F2EB]">Contact</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+            <article class="bg-[#0C0B0A]">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 py-14 sm:py-20 space-y-10">
+            <div class="space-y-4 border-b border-[#D4AF37]/15 pb-8">
+                <a href="http://localhost:8000/proyek" class="text-xs font-mono text-[#D4AF37] hover:text-[#E5C158] transition-colors">
+                    &larr; Back to All Projects
+                </a>
+                <h1 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#F5F2EB] leading-tight">
+                    Android Mobile App Showcase — Informatics Expo
+                </h1>
+                <p class="text-base sm:text-lg text-[#A8A29E] leading-relaxed">
+                    A series of Flutter-based Android mobile applications built and showcased during campus technology Expos from 2023 to 2025.
+                </p>
+
+                <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                    <div class="card-surface rounded-lg p-4">
+                        <p class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37]">Organization / Partner</p>
+                        <p class="text-sm font-semibold text-[#F5F2EB] mt-1">HMTI &amp; Universitas Khairun</p>
+                    </div>
+                    <div class="card-surface rounded-lg p-4">
+                        <p class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37]">Year</p>
+                        <p class="text-sm font-semibold text-[#F5F2EB] mt-1 font-mono">2024</p>
+                    </div>
+                    <div class="card-surface rounded-lg p-4">
+                        <p class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37]">Category</p>
+                        <p class="text-sm font-semibold text-[#F5F2EB] mt-1">Mobile</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-surface rounded-lg overflow-hidden">
+                <div class="border-b border-[#D4AF37]/15 bg-[#0C0B0A]/90 p-5">
+    <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#B91C1C]"></span>
+            <span class="w-2 h-2 rounded-full bg-[#D4AF37]/70"></span>
+            <span class="w-2 h-2 rounded-full bg-[#A8A29E]/40"></span>
+        </div>
+        <span class="text-[11px] font-mono uppercase tracking-wider text-[#D4AF37] border border-[#D4AF37]/30 px-2 py-0.5 rounded bg-[#141210]">
+            Mobile &middot; 2024
+        </span>
+    </div>
+
+            <div class="border border-[#D4AF37]/20 rounded-md p-3 bg-[#141210] space-y-2 text-xs">
+            <div class="flex items-center justify-between">
+                <span class="font-semibold text-[#F5F2EB]">Flutter Android Showcase</span>
+                <span class="font-mono text-[11px] text-[#D4AF37]">Expo 2023&ndash;2025</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">UI Screen</span>
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">Navigation</span>
+                <span class="px-2 py-1 border border-white/10 rounded text-[11px] font-mono text-[#A8A29E] bg-[#0C0B0A]/60">GitHub</span>
+            </div>
+        </div>
+    </div>
+            </div>
+
+            <div class="space-y-8">
+                <section class="space-y-2">
+                    <h2 class="font-serif text-xl font-bold text-[#F5F2EB]">Background</h2>
+                    <p class="text-base text-[#A8A29E] leading-relaxed">As an active member and Mobile App booth PIC, tangible demo apps were needed to introduce Android development to new students and Expo visitors.</p>
+                </section>
+
+                <section class="space-y-3">
+                    <h2 class="font-serif text-xl font-bold text-[#F5F2EB]">Key Features</h2>
+                    <ul class="space-y-2 text-base text-[#A8A29E]">
+                                                    <li class="flex items-start gap-2.5">
+                                <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                <span>Clean, responsive Android UI built with Flutter.</span>
+                            </li>
+                                                    <li class="flex items-start gap-2.5">
+                                <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                <span>Live interactive demonstrations for visitors at the campus exhibition booth.</span>
+                            </li>
+                                                    <li class="flex items-start gap-2.5">
+                                <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-[#D4AF37] shrink-0"></span>
+                                <span>Source code managed cleanly with Git and GitHub.</span>
+                            </li>
+                                            </ul>
+                </section>
+
+                <section class="space-y-3">
+                    <h2 class="font-serif text-xl font-bold text-[#F5F2EB]">Tech Stack</h2>
+                    <div class="flex flex-wrap gap-2">
+                                                    <span class="px-3 py-1 text-xs font-mono border border-[#D4AF37]/25 rounded bg-[#141210] text-[#F5F2EB]">
+                                Flutter
+                            </span>
+                                                    <span class="px-3 py-1 text-xs font-mono border border-[#D4AF37]/25 rounded bg-[#141210] text-[#F5F2EB]">
+                                Dart
+                            </span>
+                                                    <span class="px-3 py-1 text-xs font-mono border border-[#D4AF37]/25 rounded bg-[#141210] text-[#F5F2EB]">
+                                Git
+                            </span>
+                                                    <span class="px-3 py-1 text-xs font-mono border border-[#D4AF37]/25 rounded bg-[#141210] text-[#F5F2EB]">
+                                GitHub
+                            </span>
+                                            </div>
+                </section>
+
+                <section class="card-surface rounded-lg p-6 space-y-2">
+                    <h2 class="font-serif text-lg font-bold text-[#E5C158]">Outcome &amp; Impact</h2>
+                    <p class="text-base text-[#A8A29E] leading-relaxed">Served as a hands-on showcase for the Mobile App division across three consecutive campus Expo periods (2023–2025).</p>
+                </section>
+
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                                            <a href="https://github.com/dodskiy" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                            View Code on GitHub
+                        </a>
+                                                            <a href="http://localhost:8000#kontak" class="btn-secondary">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </article>
+    </main>
+
+    <footer class="border-t border-[#D4AF37]/15 bg-[#0C0B0A] mt-20">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-[#A8A29E]">
+            <div>
+                <p class="font-display font-semibold tracking-wider text-[#F5F2EB]">Dodipratama Krois</p>
+                <p class="mt-1 text-xs">&copy; 2026 All rights reserved. Built with Laravel &amp; Tailwind CSS.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-5 text-xs font-mono uppercase tracking-wider">
+                <a href="https://github.com/dodskiy" target="_blank" rel="noopener noreferrer" class="hover:text-[#D4AF37] transition-colors py-1">GitHub</a>
+                <a href="mailto:dodskiypratama@gmail.com" class="hover:text-[#D4AF37] transition-colors py-1">Email</a>
+                <a href="https://wa.me/6285754530946" target="_blank" rel="noopener noreferrer" class="hover:text-[#D4AF37] transition-colors py-1">WhatsApp</a>
+                <a href="http://localhost:8000/cv/unduh" class="text-[#D4AF37] hover:text-[#E5C158] transition-colors py-1">Download CV</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
