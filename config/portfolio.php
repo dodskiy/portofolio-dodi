@@ -30,7 +30,7 @@ return [
         'cv_file' => 'files/cv-dodipratama-krois.pdf',
         'facts' => [
             [
-                'value' => '3+',
+                'value' => '5+',
                 'label' => ['id' => 'Proyek Nyata Instansi & Kampus', 'en' => 'Real Institutional & Campus Projects'],
             ],
             [
@@ -60,6 +60,7 @@ return [
             'items' => [
                 ['name' => 'Jaringan Komputer & LAN', 'level' => 85, 'note' => ['id' => 'Kabel LAN, topologi & konfigurasi dasar', 'en' => 'LAN cabling, topology & basic config']],
                 ['name' => 'IT Support & Troubleshooting', 'level' => 85, 'note' => ['id' => 'Pemeliharaan perangkat & jaringan instansi', 'en' => 'Hardware & institutional network maintenance']],
+                ['name' => 'Ethical Hacking & Cyber Security Dasar', 'level' => 78, 'note' => ['id' => 'Simulasi keamanan jaringan, analisis kerentanan & edukasi siber', 'en' => 'Network security simulation, basic vulnerability analysis & cyber awareness']],
             ],
         ],
         'tools' => [
@@ -259,6 +260,84 @@ return [
                 'en' => 'Served as a hands-on showcase for the Mobile App division across three consecutive campus Expo periods (2023–2025).',
             ],
         ],
+        [
+            'slug' => 'aplikasi-bank-sampah-expo-informatika-8',
+            'title' => [
+                'id' => 'Aplikasi Bank Sampah — Stand Mobile Expo Informatika 8.0',
+                'en' => 'Waste Bank Mobile App — Informatics Expo 8.0',
+            ],
+            'category' => 'mobile',
+            'category_label' => ['id' => 'Mobile', 'en' => 'Mobile'],
+            'year' => '2025',
+            'client_or_org' => 'Expo Informatika 8.0 — Stand Mobile HMTI',
+            'is_featured' => true,
+            'tech_stack' => ['Flutter', 'Dart', 'REST API', 'GitHub'],
+            'demo_url' => null,
+            'repo_url' => 'https://github.com/dodskiy',
+            'summary' => [
+                'id' => 'Aplikasi mobile Bank Sampah yang dipamerkan pada Stand Mobile Expo Informatika 8.0 untuk memudahkan pencatatan setoran sampah terpilah, poin nasabah, dan edukasi daur ulang.',
+                'en' => 'A Waste Bank mobile application showcased at the Informatics Expo 8.0 Mobile Booth to streamline sorted waste deposits, user reward points, and recycling awareness.',
+            ],
+            'background' => [
+                'id' => 'Pengelolaan bank sampah konvensional sering terkendala pencatatan buku manual. Aplikasi ini dirancang sebagai karya unggulan Stand Mobile Expo Informatika 8.0 untuk mendigitalkan proses setor hingga konversi poin.',
+                'en' => 'Conventional waste banks often rely on manual logbooks. This app was built as a flagship demo for the Informatics Expo 8.0 Mobile Booth to digitize deposits and point conversion.',
+            ],
+            'features' => [
+                'id' => [
+                    'Katalog jenis sampah terpilah (plastik, kertas, logam) lengkap dengan estimasi nilai poin.',
+                    'Riwayat transaksi setoran sampah dan saldo poin nasabah secara transparan.',
+                    'Antarmuka mobile interaktif yang didemokan langsung kepada pengunjung Expo Informatika 8.0.',
+                ],
+                'en' => [
+                    'Categorized recyclable waste catalog (plastic, paper, metal) with point value estimates.',
+                    'Transparent deposit history and customer reward point balance tracking.',
+                    'Interactive mobile interface demonstrated live to Informatics Expo 8.0 visitors.',
+                ],
+            ],
+            'outcome' => [
+                'id' => 'Menjadi proyek unggulan di Stand Mobile Expo Informatika 8.0 dan menarik perhatian pengunjung terhadap solusi teknologi ramah lingkungan.',
+                'en' => 'Featured as a highlight project at the Informatics Expo 8.0 Mobile Booth, showcasing eco-friendly digital solutions to attendees.',
+            ],
+        ],
+        [
+            'slug' => 'laju-app-transportasi-on-demand',
+            'title' => [
+                'id' => 'Laju-App — Aplikasi Transportasi & Layanan On-Demand',
+                'en' => 'Laju-App — On-Demand Ride & Delivery Mobile App',
+            ],
+            'category' => 'mobile',
+            'category_label' => ['id' => 'Mobile', 'en' => 'Mobile'],
+            'year' => '2025',
+            'client_or_org' => 'Proyek Mandiri & Eksplorasi Produk',
+            'is_featured' => true,
+            'tech_stack' => ['Flutter', 'Dart', 'Maps UI', 'REST API'],
+            'demo_url' => null,
+            'repo_url' => 'https://github.com/dodskiy',
+            'summary' => [
+                'id' => 'Aplikasi mobile layanan transportasi dan pengantaran on-demand (serupa Grab) dengan alur pemesanan ojek, kurir lokal, estimasi tarif, dan pelacakan rute.',
+                'en' => 'An on-demand ride-hailing and delivery mobile application (similar to Grab) featuring ride booking, local courier services, fare estimation, and route tracking.',
+            ],
+            'background' => [
+                'id' => 'Dirancang untuk mengeksplorasi arsitektur UI/UX aplikasi super-app transportasi lokal yang cepat, ringan, dan sesuai kebutuhan mobilitas harian masyarakat.',
+                'en' => 'Built to explore super-app mobile UI/UX architecture tailored for fast, lightweight local transportation and daily delivery needs.',
+            ],
+            'features' => [
+                'id' => [
+                    'Layanan multi-fitur dalam satu aplikasi: LajuRide (ojek), LajuCar, dan LajuSend (pengantaran barang).',
+                    'Penentuan titik jemput dan tujuan dengan estimasi jarak serta tarif perjalanan.',
+                    'Alur status pesanan real-time mulai dari pencarian driver hingga perjalanan selesai.',
+                ],
+                'en' => [
+                    'Multi-service hub in one app: LajuRide (bike), LajuCar, and LajuSend (parcel delivery).',
+                    'Pickup and drop-off selection with distance and fare estimation.',
+                    'Real-time order status flow from driver matching to trip completion.',
+                ],
+            ],
+            'outcome' => [
+                'id' => 'Menghasilkan prototipe aplikasi mobile transportasi on-demand yang siap dikembangkan lebih lanjut dengan integrasi peta dan sistem pembayaran.',
+                'en' => 'Delivered a functional on-demand mobility app prototype ready for further map and payment gateway integration.',
+            ],
+        ],
     ],
 
     'achievements' => [
@@ -327,14 +406,26 @@ return [
     'organizations' => [
         [
             'role' => [
-                'id' => 'Anggota Minat & Bakat Bidang Mobile App & Ethical Hacking',
-                'en' => 'Member of Mobile App & Ethical Hacking Interest Division',
+                'id' => 'Anggota Minat & Bakat Bidang Mobile App',
+                'en' => 'Member of Mobile App Interest & Talent Division',
             ],
             'organization' => 'Himpunan Mahasiswa Teknik Informatika (HMTI) — Universitas Khairun',
             'period' => ['id' => 'Mar 2024 – Feb 2026', 'en' => 'Mar 2024 – Feb 2026'],
             'description' => [
                 'id' => 'Berperan aktif sebagai anggota pengembang mobile, mengikuti pelatihan teknis, serta berkolaborasi dalam pembuatan proyek aplikasi kampus.',
                 'en' => 'Active mobile developer member participating in technical workshops and collaborating on campus application projects.',
+            ],
+        ],
+        [
+            'role' => [
+                'id' => 'Anggota Minat & Bakat Bidang Ethical Hacking',
+                'en' => 'Member of Ethical Hacking Interest & Talent Division',
+            ],
+            'organization' => 'Himpunan Mahasiswa Teknik Informatika (HMTI) — Universitas Khairun',
+            'period' => ['id' => 'Mar 2024 – Feb 2026', 'en' => 'Mar 2024 – Feb 2026'],
+            'description' => [
+                'id' => 'Aktif mempelajari dan mempraktikkan dasar keamanan siber, analisis kerentanan jaringan/web, serta berkolaborasi dalam kegiatan edukasi keamanan digital di lingkungan HMTI.',
+                'en' => 'Actively learning and practicing cybersecurity fundamentals, basic network/web vulnerability analysis, and collaborating on digital security awareness initiatives within HMTI.',
             ],
         ],
         [
@@ -347,6 +438,18 @@ return [
             'description' => [
                 'id' => 'Mengelola stand pameran aplikasi mobile dan mempresentasikan karya mahasiswa kepada pengunjung selama periode Expo 2023–2025.',
                 'en' => 'Managed the mobile app exhibition booth and demonstrated student-built applications to visitors during the 2023–2025 Expos.',
+            ],
+        ],
+        [
+            'role' => [
+                'id' => 'Penanggung Jawab (PJ) Stand Ethical Hacking',
+                'en' => 'Person in Charge (PIC) — Ethical Hacking Exhibition Booth',
+            ],
+            'organization' => 'Expo Teknik Informatika — Universitas Khairun',
+            'period' => ['id' => '2023 – 2025', 'en' => '2023 – 2025'],
+            'description' => [
+                'id' => 'Bertanggung jawab mengelola stand pameran Ethical Hacking, mendemonstrasikan simulasi keamanan jaringan dan pengujian kerentanan dasar, serta mengedukasi pengunjung Expo.',
+                'en' => 'Served as PIC for the Ethical Hacking exhibition booth, demonstrating basic network security simulations, vulnerability awareness, and educating Expo visitors.',
             ],
         ],
     ],
